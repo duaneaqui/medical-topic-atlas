@@ -448,11 +448,13 @@ export const patientUnits = [
             code: "MS 09",
             short: "IV",
             title: "IV Therapy",
-            faces: 3,
+            faces: 5,
             images: [
               `${import.meta.env.BASE_URL}assets/cards/ms/ms09_iv_01.webp`,
               `${import.meta.env.BASE_URL}assets/cards/ms/ms09_iv_02.webp`,
               `${import.meta.env.BASE_URL}assets/cards/ms/ms09_iv_03.webp`,
+              `${import.meta.env.BASE_URL}assets/cards/ms/ms09_iv_04.webp`,
+              `${import.meta.env.BASE_URL}assets/cards/ms/ms09_iv_05.webp`,
             ],
           },
           {
